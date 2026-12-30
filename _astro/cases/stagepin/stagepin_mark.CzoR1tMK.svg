@@ -1,0 +1,20 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Case page / Desktop 1440">
+<g id="Hero">
+<g id="Intro">
+<g id="Stagepin logo">
+<g id="Stagepin / Mark">
+<path id="Bubble" d="M0 18C0 13.2261 1.89642 8.64773 5.27208 5.27208C8.64773 1.89642 13.2261 0 18 0C22.7739 0 27.3523 1.89642 30.7279 5.27208C34.1036 8.64773 36 13.2261 36 18C36 20.3638 35.5344 22.7044 34.6298 24.8883C33.7252 27.0722 32.3994 29.0565 30.7279 30.7279C29.0565 32.3994 27.0722 33.7252 24.8883 34.6298C22.7044 35.5344 20.3638 36 18 36H2.64706C0.882353 36 0 35.1176 0 33.3529V18Z" fill="url(#paint0_linear_50_1126)"/>
+<rect id="Diamond" x="8.73486" y="18" width="13.1029" height="13.1029" rx="1.58824" transform="rotate(-45 8.73486 18)" fill="#F8CD46"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_50_1126" x1="0" y1="36" x2="36" y2="21.1765" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1F5FE0"/>
+<stop offset="1" stop-color="#438FF9"/>
+</linearGradient>
+</defs>
+</svg>

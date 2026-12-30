@@ -1,0 +1,20 @@
+<svg width="21.2212" height="22" viewBox="0 0 21.2212 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Logo" clip-path="url(#clip0_0_24)">
+<path id="Vector" d="M12.4033 21.4712C11.8465 22.1723 10.7177 21.7882 10.7043 20.893L10.5082 7.79988H19.3121C20.9066 7.79988 21.796 9.64165 20.8044 10.8904L12.4033 21.4712Z" fill="url(#paint0_linear_0_24)"/>
+<path id="Vector_2" d="M12.4033 21.4712C11.8465 22.1723 10.7177 21.7882 10.7043 20.893L10.5082 7.79988H19.3121C20.9066 7.79988 21.796 9.64165 20.8044 10.8904L12.4033 21.4712Z" fill="url(#paint1_linear_0_24)" fill-opacity="0.2"/>
+<path id="Vector_3" d="M8.82278 0.403203C9.3796 -0.297877 10.5082 0.0862472 10.5217 0.981433L10.6077 14.0745H1.91381C0.319298 14.0745 -0.570242 12.2328 0.42151 10.9838L8.82278 0.403203Z" fill="#3ECF8E"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_24" x1="10.5082" y1="10.7029" x2="18.3326" y2="13.9844" gradientUnits="userSpaceOnUse">
+<stop stop-color="#249361"/>
+<stop offset="1" stop-color="#3ECF8E"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_24" x1="7.03922" y1="5.95324" x2="10.6075" y2="12.6706" gradientUnits="userSpaceOnUse">
+<stop/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_0_24">
+<rect width="21.2212" height="22" fill="white"/>
+</clipPath>
+</defs>
+</svg>
